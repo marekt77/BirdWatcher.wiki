@@ -1,6 +1,6 @@
 Welcome to the BirdWatcher wiki!
 
-This is were you can find instructions on how to build the Bird Watcher device, as well any need circuits.
+This is were you can find instructions on how to build the Bird Watcher device.  
 
 * BirdWatcher Device
     * [Parts List](https://github.com/marekt77/BirdWatcher/wiki/PartsList)
