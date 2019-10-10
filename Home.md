@@ -5,4 +5,4 @@ This is were you can find instructions on how to build the Bird Watcher device, 
 * BirdWatcher Device
     * [Parts List](https://github.com/marekt77/BirdWatcher/wiki/PartsList)
     * [Tool List](https://github.com/marekt77/BirdWatcher/wiki/ToolsList)
-    * [Device Assembly](https://github.com/marekt77/BirdWatcher/wiki/BuildInstructions)
+    * [Device Assembly](https://github.com/marekt77/BirdWatcher/wiki/BirdWatcher-IoT-Device-Assembly-Instructions)
