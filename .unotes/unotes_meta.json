@@ -1,0 +1,18 @@
+{
+  "name": "",
+  "isOrdered": true,
+  "folders": {
+    "images": {
+      "name": "images",
+      "isOrdered": true,
+      "folders": {},
+      "files": {}
+    }
+  },
+  "files": {
+    "BuildInstructions": 0,
+    "Home": 1,
+    "PartsList": 2,
+    "ToolsList": 3
+  }
+}
